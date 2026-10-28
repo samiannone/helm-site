@@ -9,6 +9,9 @@ Marketing site for HELM, the personal command center. Static HTML/CSS/JS, no bui
 | `assets/site.js` | 3D hero (three.js), scroll and tilt motion, trial quiz, tour tabs, waitlist submit |
 | `assets/shots/` | Real HELM screenshots (glass mode, sample data for a fictional user) |
 | `assets/vendor/` | three.js r128 (MIT), self-hosted |
+| `assets/icons/` | App icons from Simple Icons (CC0) |
+| `assets/og.png` | Link preview image (1200×630) |
+| `design/night-watch.md` | The design philosophy behind the page and preview image |
 | `netlify.toml` | Publish settings and security headers |
 
 ## Preview locally

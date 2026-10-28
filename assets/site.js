@@ -2,6 +2,7 @@
 // HELM marketing site: hero scene, scroll and tilt motion, quiz preview, tour tabs, waitlist form.
 (() => {
   "use strict";
+  document.documentElement.classList.add("js");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -210,38 +211,37 @@
     update();
   }
 
-  /* ---------- Tilt: framed shots follow the pointer ---------- */
-  if (!reduce && window.matchMedia("(hover: hover)").matches) {
-    $$("[data-tilt]").forEach((el) => {
-      const base = getComputedStyle(el);
-      const ry0 = base.getPropertyValue("--ry").trim() || "-6deg";
-      el.addEventListener("pointermove", (e) => {
-        const r = el.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width - 0.5;
-        const y = (e.clientY - r.top) / r.height - 0.5;
-        el.style.setProperty("--ry", `${(x * 10).toFixed(2)}deg`);
-        el.style.setProperty("--rx", `${(-y * 8).toFixed(2)}deg`);
-      });
-      el.addEventListener("pointerleave", () => {
-        el.style.setProperty("--ry", ry0);
-        el.style.setProperty("--rx", "3deg");
-      });
-    });
+  /* ---------- Watch bill: a "now" line at the viewer's local time ---------- */
+  const now = $("#watch-now");
+  const axis = $(".watch__row--axis .watch__track");
+  if (now && axis) {
+    const place = () => {
+      if (!axis.offsetWidth) { now.hidden = true; return; }
+      const d = new Date();
+      const frac = (d.getHours() * 60 + d.getMinutes()) / 1440;
+      const host = now.offsetParent || now.parentElement;
+      const left = axis.getBoundingClientRect().left - host.getBoundingClientRect().left + frac * axis.offsetWidth;
+      now.style.left = `${left}px`;
+      now.hidden = false;
+    };
+    place();
+    window.addEventListener("resize", place);
+    setInterval(place, 60_000);
   }
 
   /* ---------- Quiz preview: answers -> pages, agents, apps ---------- */
   const form = $("#quiz-form");
   const AGENTS = {
-    brief: ["Morning Brief", "6:45 AM"],
-    shutdown: ["Evening Shutdown", "9:30 PM"],
+    brief: ["Morning Brief", "6:45 am"],
+    shutdown: ["Evening Shutdown", "9:30 pm"],
     triage: ["Inbox Triage", "every 15 min"],
     sentinel: ["Deadline Sentinel", "hourly"],
-    review: ["Weekly Review", "Sun 7 PM"],
-    news: ["News Brief", "6:15 AM"],
-    career: ["Career Scout", "Mon · Thu 5 PM"],
-    ventures: ["Venture Ops", "daily 8 AM"],
-    markets: ["Markets Brief", "2:30 PM weekdays"],
-    doctor: ["Connector Doctor", "Sun 10 AM"],
+    review: ["Weekly Review", "Sun 7 pm"],
+    news: ["News Brief", "6:15 am"],
+    career: ["Career Scout", "Mon and Thu 5 pm"],
+    ventures: ["Venture Ops", "daily 8 am"],
+    markets: ["Markets Brief", "weekdays 2:30 pm"],
+    doctor: ["Connector Doctor", "Sun 10 am"],
     ask: ["Ask HELM", "on demand"],
   };
   function build() {
@@ -290,13 +290,13 @@
       const n = document.createElement("span");
       n.textContent = AGENTS[k][0];
       const w = document.createElement("span");
-      w.className = "num";
+      w.className = "when";
       w.textContent = AGENTS[k][1];
       li.append(n, w);
       li.style.animationDelay = `${i * 30}ms`;
       al.append(li);
     });
-    $("#plan-sum").textContent = `${pages.length} pages · ${agents.length} agents · ${reads.length} apps`;
+    $("#plan-sum").textContent = `${pages.length} pages, ${agents.length} agents, ${reads.length} apps`;
     $("#plan-label").textContent = owner() === "Your" ? "Your HELM" : `${owner()}'s HELM`;
     const hidden = $("#quiz-answers");
     if (hidden) hidden.value = JSON.stringify({ life, apps, hand, hobbies });
