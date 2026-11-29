@@ -6,6 +6,7 @@ Marketing site for HELM, the personal command center. Static HTML/CSS/JS, no bui
 | --- | --- |
 | `index.html` | The page: the walkthrough, a day with HELM, outdoors, phone, trial quiz, trust, waitlist, FAQ |
 | `assets/site.css` | Styles: a white, airy theme on HELM's own typefaces |
+| `assets/liquid.js` | HELM's glass form (WebGL), ported from the app's `HelmLiquid` |
 | `assets/site.js` | Clips that play on screen, the walkthrough player, the trial quiz, waitlist submit |
 | `assets/video/` | Clips cut from the HELM walkthrough videos, their posters, and the full walkthrough |
 | `assets/og.png` | Link preview image (1200×630) |

@@ -45,6 +45,33 @@
     });
   }
 
+  /* ---------- The walkthrough settles flat as it scrolls into view ---------- */
+  const filmWrap = $("#film-wrap");
+  if (filmWrap && !reduce) {
+    let queued = false;
+    const settle = () => {
+      queued = false;
+      const r = filmWrap.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const p = Math.min(Math.max((vh - r.top) / (vh * 0.9), 0), 1);
+      const e = 1 - Math.pow(1 - p, 3);
+      filmWrap.style.setProperty("--tilt", `${(14 * (1 - e)).toFixed(2)}deg`);
+      filmWrap.style.setProperty("--scale", (0.95 + 0.05 * e).toFixed(4));
+    };
+    window.addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(settle); } }, { passive: true });
+    window.addEventListener("resize", settle);
+    settle();
+  }
+
+  /* ---------- The phones straighten once they are in view ---------- */
+  const phones = $("#phones");
+  if (phones && "IntersectionObserver" in window) {
+    const seen = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { phones.classList.add("is-in"); seen.disconnect(); }
+    }, { threshold: 0.35 });
+    seen.observe(phones);
+  }
+
   /* ---------- Nav: a hairline once the page has scrolled ---------- */
   const nav = $(".nav");
   if (nav) {
@@ -142,7 +169,10 @@
     let at = 0;
     let timers = [];
 
+    const glass = $("#plan-glass");
+    const mood = (state) => window.helmLiquid?.setState(glass, state);
     const reset = () => {
+      mood("idle");
       timers.forEach(clearTimeout);
       timers = [];
       plan.classList.remove("is-building");
@@ -173,6 +203,7 @@
         "Turning on Approvals for every write",
       ];
       plan.classList.add("is-building");
+      mood("thinking");
       buildBox.hidden = false;
       state.textContent = "Building";
       const step = reduce ? 0 : 420;
@@ -194,6 +225,8 @@
         const part = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
         hello.textContent = owner() === "Your" ? `${part}.` : `${part}, ${owner()}.`;
         restart.hidden = false;
+        mood("speaking");
+        timers.push(setTimeout(() => mood("idle"), 1600));
       }, lines.length * step + (reduce ? 0 : 200)));
     };
 

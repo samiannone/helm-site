@@ -6,6 +6,7 @@
 :root {
   color-scheme: light;
   --paper: #ffffff;
+  --bg: #ffffff;         /* the glass reads its light from here */
   --mist: #f6f6f4;       /* alternate bands */
   --card: #ffffff;
   --ink: #161616;
@@ -97,7 +98,12 @@ p { text-wrap: pretty; }
 /* Hero: the videos' title card */
 .hero { padding-block: clamp(64px, 10vw, 120px) clamp(72px, 9vw, 120px); }
 .hero__in { display: grid; justify-items: center; text-align: center; gap: 22px; margin-bottom: clamp(48px, 7vw, 80px); }
-.hero__mark { width: 40px; height: 46px; fill: var(--ink); margin-bottom: 8px; }
+/* The living form: HELM's glass, drawn by assets/liquid.js; the flat mark until it is live. */
+.liquid { position: relative; display: inline-grid; place-items: center; flex: none; }
+.liquid canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.liquid.is-live .liquid__fallback { visibility: hidden; }
+.hero__glass { width: 200px; height: 200px; margin: -24px 0 -16px; }
+.hero__mark { width: 40px; height: 46px; fill: var(--ink); }
 .hero__title { font: 400 var(--step-4)/1.04 var(--serif); letter-spacing: -0.02em; max-width: 14ch; }
 .hero__lede { max-width: 44ch; color: var(--ink-2); font-size: var(--step-1); line-height: 1.55; }
 .hero__cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 6px; }
@@ -117,7 +123,7 @@ p { text-wrap: pretty; }
   outline: 1px solid rgba(22, 22, 22, 0.06); outline-offset: -1px;
 }
 .film video, .chapter__clip video, .outdoors__lead video { width: 100%; height: auto; aspect-ratio: 1280 / 694; object-fit: cover; }
-.film { max-width: var(--max); margin: 0 auto; }
+.film { max-width: var(--max); margin: 0 auto; transform-origin: 50% 0%; transform: perspective(2200px) rotateX(var(--tilt, 0deg)) scale(var(--scale, 1)); will-change: transform; }
 .film.is-playing video { aspect-ratio: 1440 / 900; object-fit: contain; background: #000; }
 .film__play {
   position: absolute; left: 20px; bottom: 20px;
@@ -170,6 +176,16 @@ p { text-wrap: pretty; }
 .phones::-webkit-scrollbar { display: none; }
 @media (min-width: 1000px) { .phones { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; margin-inline: 0; padding-inline: 0; } }
 .phones figure { display: grid; gap: 14px; align-content: start; scroll-snap-align: start; }
+/* On wide screens the phones start a little fanned, and straighten as they come into view. */
+@media (min-width: 1000px) and (prefers-reduced-motion: no-preference) {
+  .phones { perspective: 1800px; }
+  .phones video { transition: transform 1100ms var(--ease); }
+  .js .phones:not(.is-in) figure:nth-child(1) video { transform: rotateY(16deg) translateZ(-40px); }
+  .js .phones:not(.is-in) figure:nth-child(2) video { transform: rotateY(6deg) translateZ(-10px); }
+  .js .phones:not(.is-in) figure:nth-child(3) video { transform: rotateY(-6deg) translateZ(-10px); }
+  .js .phones:not(.is-in) figure:nth-child(4) video { transform: rotateY(-16deg) translateZ(-40px); }
+  .phones figure:nth-child(2) video, .phones figure:nth-child(3) video { transition-delay: 80ms; }
+}
 .phones video { width: 100%; height: auto; aspect-ratio: 400 / 840; object-fit: cover; border-radius: 12.5% / 6%; background: #1a1a1a; box-shadow: 0 30px 50px -30px rgba(22, 22, 22, 0.35); }
 .phones figure { max-width: 260px; }
 @media (min-width: 1000px) { .phones figure { max-width: none; } .phones { gap: 40px; padding-inline: 24px; } }
@@ -222,7 +238,8 @@ p { text-wrap: pretty; }
 .plan { min-width: 0; padding: 28px; border-radius: 16px; background: var(--card); box-shadow: var(--shadow); outline: 1px solid rgba(22, 22, 22, 0.06); outline-offset: -1px; display: grid; gap: 24px; }
 @media (min-width: 980px) { .plan { position: sticky; top: calc(88px + env(safe-area-inset-top, 0px)); } }
 .plan__head { display: flex; gap: 14px; align-items: flex-start; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
-.plan__mark { width: 24px; height: 28px; fill: var(--ink); flex: none; margin-top: 3px; }
+.plan__glass { width: 64px; height: 64px; margin: -14px -8px -14px -14px; }
+.plan__mark { width: 24px; height: 28px; fill: var(--ink); }
 .plan__who { min-width: 0; }
 .plan__label { font: 400 1.5rem/1.15 var(--serif); }
 .plan__sum { font-size: var(--step--1); color: var(--ink-3); margin-top: 4px; }
@@ -258,7 +275,8 @@ p { text-wrap: pretty; }
 .invite__in { display: grid; gap: 40px; }
 @media (min-width: 980px) { .invite__in { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 96px; align-items: center; } }
 .invite__copy { display: grid; gap: 18px; justify-items: start; }
-.invite__mark { width: 30px; height: 35px; fill: var(--ink); margin-bottom: 6px; }
+.invite__glass { width: 150px; height: 150px; margin: -28px 0 -12px -34px; }
+.invite__mark { width: 30px; height: 35px; fill: var(--ink); }
 .invite__copy p { color: var(--ink-2); font-size: var(--step-1); max-width: 44ch; }
 .invite__form { display: grid; gap: 18px; padding: 32px; border-radius: 16px; background: var(--card); box-shadow: var(--shadow); outline: 1px solid rgba(22, 22, 22, 0.06); outline-offset: -1px; }
 .hp { position: absolute; left: -9999px; }

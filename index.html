@@ -46,7 +46,7 @@
 
 <section class="hero" id="top">
   <div class="wrap hero__in">
-    <svg class="hero__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
+    <span class="liquid hero__glass" data-liquid="bead" data-size="200" data-interactive aria-hidden="true"><svg class="liquid__fallback hero__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
     <h1 class="hero__title">Everything you're steering, in one place.</h1>
     <p class="hero__lede">HELM is a personal command center for school, work, and life. Answer a few questions and it sets itself up around you.</p>
     <div class="hero__cta">
@@ -150,7 +150,7 @@
       <h2 class="section__title" id="phone-title">HELM, in your pocket</h2>
       <p>The same command center on your phone, sized for one hand.</p>
     </div>
-    <div class="phones">
+    <div class="phones" id="phones">
       <figure>
         <video data-clip src="assets/video/p-folded.mp4" poster="assets/video/p-folded.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Today on a phone, folded into tiles."></video>
         <figcaption><b>The day, folded</b> Today fits on one screen. Tap a tile to open it.</figcaption>
@@ -251,7 +251,7 @@
 
       <aside class="plan" aria-live="polite" aria-label="The HELM these answers would build">
         <div class="plan__head">
-          <svg class="plan__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
+          <span class="liquid plan__glass" id="plan-glass" data-liquid="bead" data-size="64" data-shadow="off" aria-hidden="true"><svg class="liquid__fallback plan__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
           <div class="plan__who">
             <p class="plan__label" id="plan-label">Alex's HELM</p>
             <p class="plan__sum" id="plan-sum"></p>
@@ -302,7 +302,7 @@
 <section class="section section--tint invite" id="invite" aria-labelledby="invite-title">
   <div class="wrap invite__in">
     <div class="invite__copy">
-      <svg class="invite__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
+      <span class="liquid invite__glass" data-liquid="gem" data-size="150" data-interactive aria-hidden="true"><svg class="liquid__fallback invite__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
       <h2 class="section__title" id="invite-title">Get your quiz link</h2>
       <p>HELM is opening to new people in waves. Leave your email and we'll send your personal quiz link when your spot opens.</p>
     </div>
@@ -362,6 +362,7 @@
   </div>
 </footer>
 
+<script src="assets/liquid.js" defer></script>
 <script src="assets/site.js" defer></script>
 </body>
 </html>
