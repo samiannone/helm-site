@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HELM</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Answer a few questions and HELM sets up your personal command center: your dashboard, your connected apps, and AI agents that propose while you decide.">
-<meta name="theme-color" content="#0f0f0e">
+<meta name="description" content="HELM is a personal command center for school, work, and life. Answer a few questions and it sets itself up around you, with agents that never act without your yes.">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://helmit.ai/">
 <meta property="og:title" content="HELM">
-<meta property="og:description" content="Answer a few questions. HELM sets up the rest: your dashboard, your apps, and agents that never act without your yes.">
+<meta property="og:description" content="Everything you're steering, in one place.">
 <meta property="og:image" content="https://helmit.ai/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -33,10 +33,9 @@
       <span>HELM</span>
     </a>
     <nav class="nav__links" aria-label="Sections">
-      <a href="#how">How it works</a>
+      <a href="#day">A day with HELM</a>
+      <a href="#phone">On your phone</a>
       <a href="#quiz">Try the quiz</a>
-      <a href="#tour">Tour</a>
-      <a href="#agents">Agents</a>
       <a href="#trust">Trust</a>
     </nav>
     <a class="btn btn--small" href="#invite">Get early access</a>
@@ -46,80 +45,137 @@
 <main id="main">
 
 <section class="hero" id="top">
-  <canvas class="hero__scene" id="scene" aria-hidden="true"></canvas>
   <div class="wrap hero__in">
-    <h1 class="hero__title"><span>Answer a few questions.</span> <span>HELM sets up the rest.</span></h1>
-    <p class="hero__lede">A personal command center built around one person. Take the quiz and HELM lays out your dashboard, connects the apps you already use, and puts agents to work on your day.</p>
+    <svg class="hero__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
+    <h1 class="hero__title">Everything you're steering, in one place.</h1>
+    <p class="hero__lede">HELM is a personal command center for school, work, and life. Answer a few questions and it sets itself up around you.</p>
     <div class="hero__cta">
-      <a class="btn" href="#invite">Get your invite</a>
-      <a class="btn btn--ghost" href="#quiz">Try the quiz</a>
+      <a class="btn" href="#invite">Get early access</a>
+      <a class="btn btn--ghost" href="#film-wrap">Watch the walkthrough</a>
     </div>
-    <p class="hero__note">Agents draft, sort, and plan. Nothing is sent until you approve it.</p>
+  </div>
+  <div class="wrap">
+    <figure class="film" id="film-wrap">
+      <video id="film" data-clip src="assets/video/today.mp4" data-full="assets/video/walkthrough.mp4" data-poster="assets/video/walkthrough.jpg" poster="assets/video/today.jpg" muted loop playsinline autoplay preload="auto" width="1280" height="694" aria-label="HELM's Today page: a greeting, the weather, next class, workload, and the morning's news."></video>
+      <button class="film__play" id="film-play" type="button">
+        <span class="film__icon" aria-hidden="true"></span>
+        <span>Play the walkthrough</span>
+        <span class="film__len">2:16</span>
+      </button>
+    </figure>
   </div>
 </section>
 
-<section class="stage" aria-label="HELM's Today page">
+<section class="section" id="day" aria-labelledby="day-title">
   <div class="wrap">
-    <div class="stage__persp">
-      <figure class="stage__frame" id="stage">
-        <img src="assets/shots/today.webp" srcset="assets/shots/today-sm.webp 960w, assets/shots/today.webp 1920w" sizes="(max-width: 1180px) 100vw, 1180px" width="1920" height="1200" alt="HELM's Today page in glass mode over an office atrium: a greeting, readiness and load, and the morning's ranked news.">
+    <h2 class="section__title" id="day-title">A day with HELM</h2>
+
+    <article class="chapter">
+      <div class="chapter__clip">
+        <video data-clip src="assets/video/day.mp4" poster="assets/video/day.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="The Morning Brief and the day's timeline on HELM's Today page."></video>
+      </div>
+      <div class="chapter__text">
+        <h3>Your morning, written for you</h3>
+        <p>Every morning HELM writes a brief: the three things that matter most, where to be, and what's due. Classes, calendars, and assignments come together, so the whole day is clear at a glance.</p>
+      </div>
+    </article>
+
+    <article class="chapter chapter--flip">
+      <div class="chapter__clip">
+        <video data-clip src="assets/video/voice.mp4" poster="assets/video/voice.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="Asking HELM out loud what is due tomorrow, and its spoken answer."></video>
+      </div>
+      <div class="chapter__text">
+        <h3>Ask it out loud</h3>
+        <p>"What do I have due tomorrow?" Two things: Problem Set 7 and the market analysis memo. Hold the globe, or press Ctrl+Space, and just ask.</p>
+      </div>
+    </article>
+
+    <article class="chapter">
+      <div class="chapter__clip">
+        <video data-clip src="assets/video/plan.mp4" poster="assets/video/plan.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="Typing a task with the word tomorrow, and HELM filing it on tomorrow in the Plan."></video>
+      </div>
+      <div class="chapter__text">
+        <h3>Write it down once</h3>
+        <p>Type a task the way you'd say it. HELM reads "tomorrow" and files it on the right day, right next to the coursework.</p>
+      </div>
+    </article>
+
+    <article class="chapter chapter--flip">
+      <div class="chapter__clip">
+        <video data-clip src="assets/video/inbox.mp4" poster="assets/video/inbox.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="HELM's Inbox, with threads sorted into lanes and one message open."></video>
+      </div>
+      <div class="chapter__text">
+        <h3>Every inbox, in four lanes</h3>
+        <p>Every inbox lands in one place, sorted into Needs reply, Waiting, FYI, and Newsletters. Answer what needs a reply and skip the rest.</p>
+      </div>
+    </article>
+
+    <article class="chapter">
+      <div class="chapter__clip">
+        <video data-clip src="assets/video/approvals.mp4" poster="assets/video/approvals.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="An agent's draft reply waiting in Approvals, approved with one tap."></video>
+      </div>
+      <div class="chapter__text">
+        <h3>Nothing leaves without your yes</h3>
+        <p>Agents draft the replies. You see exactly what would be sent, and one tap sends it. Nothing goes out without your approval.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section--tint" id="outdoors" aria-labelledby="outdoors-title">
+  <div class="wrap">
+    <div class="intro">
+      <h2 class="section__title" id="outdoors-title">And for days outside</h2>
+      <p>HELM maps the mountains in 3D, with live conditions: snow, wind, temperature, and avalanche danger.</p>
+    </div>
+    <div class="outdoors__lead">
+      <video data-clip src="assets/video/outdoors.mp4" poster="assets/video/outdoors.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="A 3D map of the Colorado mountains with temperatures and scores for nearby hikes."></video>
+    </div>
+    <div class="outdoors__pair">
+      <figure>
+        <video data-clip src="assets/video/ski.mp4" poster="assets/video/ski.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="Arapahoe Basin as a 3D map with its runs and lifts."></video>
+        <figcaption><b>Every ski area in 3D.</b> Turn the mountain and see its runs and lifts on real terrain.</figcaption>
+      </figure>
+      <figure>
+        <video data-clip src="assets/video/hike.mp4" poster="assets/video/hike.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="The Emerald Lake trail drawn on 3D terrain."></video>
+        <figcaption><b>Every hike, scored.</b> The route, the climb, and whether today is a good day to go.</figcaption>
       </figure>
     </div>
-    <p class="stage__cap">The Today page in glass mode. Every screen on this site is the real HELM app, shown with sample data.</p>
   </div>
 </section>
 
-<section class="works" aria-labelledby="works-title">
-  <div class="wrap works__in">
-    <h2 class="works__title" id="works-title">Reads from the apps you already use</h2>
-    <ul class="works__list">
-      <li><span class="logo" style="--icon: url(icons/gmail.svg)"></span>Gmail</li>
-      <li><span class="logo logo--text" aria-hidden="true">O</span>Outlook</li>
-      <li><span class="logo logo--text" aria-hidden="true">S</span>Slack</li>
-      <li><span class="logo" style="--icon: url(icons/googlecalendar.svg)"></span>Google Calendar</li>
-      <li><span class="logo" style="--icon: url(icons/googledrive.svg)"></span>Google Drive</li>
-      <li><span class="logo" style="--icon: url(icons/instructure.svg)"></span>Canvas</li>
-      <li><span class="logo" style="--icon: url(icons/apple.svg)"></span>Apple Health</li>
-      <li><span class="logo" style="--icon: url(icons/strava.svg)"></span>Strava</li>
-      <li><span class="logo" style="--icon: url(icons/spotify.svg)"></span>Spotify</li>
-      <li><span class="logo" style="--icon: url(icons/github.svg)"></span>GitHub</li>
-      <li><span class="logo" style="--icon: url(icons/rss.svg)"></span>News feeds</li>
-      <li><span class="logo" style="--icon: url(icons/modelcontextprotocol.svg)"></span>Any MCP server</li>
-    </ul>
-  </div>
-</section>
-
-<section class="section" id="how" aria-labelledby="how-title">
+<section class="section" id="phone" aria-labelledby="phone-title">
   <div class="wrap">
-    <div class="head">
-      <h2 id="how-title">From five minutes of questions to a running command center.</h2>
-      <p>HELM doesn't hand you an empty template. It asks about the person using it, then assembles what that person needs.</p>
+    <div class="intro">
+      <h2 class="section__title" id="phone-title">HELM, in your pocket</h2>
+      <p>The same command center on your phone, sized for one hand.</p>
     </div>
-    <ol class="steps">
-      <li>
-        <span class="steps__n" aria-hidden="true">1</span>
-        <h3>Take the quiz</h3>
-        <p>Who you are, what fills your week, where your mail and calendars live, and what you'd hand off first.</p>
-      </li>
-      <li>
-        <span class="steps__n" aria-hidden="true">2</span>
-        <h3>HELM sets itself up</h3>
-        <p>Your answers choose the pages on your rail, the apps it asks to read, and which agents go on duty. Every connection starts read-only.</p>
-      </li>
-      <li>
-        <span class="steps__n" aria-hidden="true">3</span>
-        <h3>You approve, it handles the rest</h3>
-        <p>A brief every morning, triage and reminders all day. Anything that would send, post, or book waits for your yes.</p>
-      </li>
-    </ol>
+    <div class="phones">
+      <figure>
+        <video data-clip src="assets/video/p-folded.mp4" poster="assets/video/p-folded.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Today on a phone, folded into tiles."></video>
+        <figcaption><b>The day, folded</b> Today fits on one screen. Tap a tile to open it.</figcaption>
+      </figure>
+      <figure>
+        <video data-clip src="assets/video/p-capture.mp4" poster="assets/video/p-capture.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Adding a task from the phone's capture button."></video>
+        <figcaption><b>Capture in a second</b> A thought or a task, saved before it gets away.</figcaption>
+      </figure>
+      <figure>
+        <video data-clip src="assets/video/p-approve.mp4" poster="assets/video/p-approve.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Approving a drafted reply on a phone."></video>
+        <figcaption><b>Approve from anywhere</b> A draft is waiting? Say yes from wherever you are.</figcaption>
+      </figure>
+      <figure>
+        <video data-clip src="assets/video/p-3d.mp4" poster="assets/video/p-3d.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Turning a 3D ski map with a finger on a phone."></video>
+        <figcaption><b>3D, by touch</b> Every ski area and trail is a map you turn with a finger.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
-<section class="section section--alt" id="quiz" aria-labelledby="quiz-title">
+<section class="section section--tint" id="quiz" aria-labelledby="quiz-title">
   <div class="wrap">
-    <div class="head">
-      <h2 id="quiz-title">Try the quiz.</h2>
-      <p>A five-step trial of the real thing. Nothing you pick here is saved or sent. Each answer reshapes the plan, and the last step builds it.</p>
+    <div class="intro">
+      <h2 class="section__title" id="quiz-title">Built around you, in five minutes</h2>
+      <p>HELM starts with a short quiz about the person using it, then sets up the pages, apps, and agents that person needs. Try a preview below. Nothing you pick here is saved or sent.</p>
     </div>
 
     <div class="quiz">
@@ -227,140 +283,28 @@
   </div>
 </section>
 
-<section class="section" id="tour" aria-labelledby="tour-title">
-  <div class="wrap">
-    <div class="head">
-      <h2 id="tour-title">One place for the whole week.</h2>
-    </div>
-
-    <div class="tour">
-      <div class="tour__tabs" role="tablist" aria-label="HELM pages">
-        <button role="tab" id="tab-today" aria-selected="true" aria-controls="tour-panel" data-shot="today-brief" data-title="Your day, written for you" data-text="The Morning Brief ranks the three things that matter most, where to be, what's due in 48 hours, and who's waiting on a reply. Below it, a timeline with your open gaps.">Today</button>
-        <button role="tab" id="tab-inbox" aria-selected="false" aria-controls="tour-panel" data-shot="inbox" data-title="Every inbox, in four lanes" data-text="Gmail, Outlook, and Slack together, sorted into Needs reply, Waiting on others, FYI, and Newsletters. Triage by keyboard, and filter by the part of your life a thread belongs to.">Inbox</button>
-        <button role="tab" id="tab-approvals" aria-selected="false" aria-controls="tour-panel" data-shot="approvals" data-title="Nothing leaves without your yes" data-text="Every draft, calendar change, or post an agent proposes waits here with the exact payload that would be sent. Approve it, edit it first, or reject it.">Approvals</button>
-        <button role="tab" id="tab-academics" aria-selected="false" aria-controls="tour-panel" data-shot="academics" data-title="The semester at a glance" data-text="Everything due across your courses, how heavy each week looks, and the crunch days coming up. HELM reads Canvas to see what's due and never touches your coursework.">Academics</button>
-        <button role="tab" id="tab-health" aria-selected="false" aria-controls="tour-panel" data-shot="health" data-title="Your body, next to your workload" data-text="Sleep, recovery, and activity from your Apple Watch, compared with your own 30-day normal. Patterns, never diagnoses, and the data stays on your HELM.">Health</button>
-        <button role="tab" id="tab-hobbies" aria-selected="false" aria-controls="tour-panel" data-shot="hobbies" data-title="Time that's yours" data-text="A card for each hobby. Log a session from the card, the command bar, or by voice, set a weekly target, and HELM finds you an open hour on light days.">Hobbies</button>
-        <button role="tab" id="tab-news" aria-selected="false" aria-controls="tour-panel" data-shot="news" data-title="The news, ranked for you" data-text="Headlines from sources you choose, the same story from several outlets shown once, with a neutral summary and a note on why it matters only when it touches your world.">News</button>
-        <button role="tab" id="tab-connectors" aria-selected="false" aria-controls="tour-panel" data-shot="connectors" data-title="Everything HELM reads from" data-text="Sign in to the apps your quiz picked, add calendar feeds, or plug in any MCP server by URL. New connections join read-only, and a weekly check flags anything about to expire.">Connectors</button>
-        <button role="tab" id="tab-tools" aria-selected="false" aria-controls="tour-panel" data-shot="tools" data-title="A workbench of 38 tools" data-text="A task queue, focus timer, scratchpad, calculators, converters, and engineering references. Everything you save syncs across your devices.">Tools</button>
-      </div>
-
-      <div class="tour__panel" id="tour-panel" role="tabpanel" aria-labelledby="tab-today">
-        <figure class="tour__frame" id="tour-frame">
-          <img id="tour-img" src="assets/shots/today-brief.webp" width="1920" height="1200" alt="HELM's Today page: the Morning Brief, a timeline, and items due in 72 hours.">
-        </figure>
-        <div class="tour__copy">
-          <h3 id="tour-title">Your day, written for you</h3>
-          <p id="tour-text">The Morning Brief ranks the three things that matter most, where to be, what's due in 48 hours, and who's waiting on a reply. Below it, a timeline with your open gaps.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section--alt" id="agents" aria-labelledby="agents-title">
-  <div class="wrap">
-    <div class="head">
-      <h2 id="agents-title">They propose. You decide.</h2>
-      <p>Each agent stands its own watch, on a schedule and a monthly budget. It reads only what it's given, treats every email and web page as data rather than instructions, and stops the moment you flip the kill switch.</p>
-    </div>
-
-    <div class="watch" role="table" aria-label="When each agent runs, across a 24-hour day">
-      <div class="watch__row watch__row--axis" role="row" aria-hidden="true">
-        <span class="watch__name"></span>
-        <div class="watch__track">
-          <span style="left:0%">12 am</span><span style="left:25%">6 am</span><span style="left:50%">noon</span><span style="left:75%">6 pm</span><span style="left:100%">12 am</span>
-        </div>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>Morning Brief</b><small>Weekdays 6:45 am</small></span>
-        <div class="watch__track" role="cell"><i class="dot" style="left:28.1%"></i></div>
-        <p class="watch__what" role="cell">One screen: the three things that matter most, where to be, what's due, replies owed.</p>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>Inbox Triage</b><small>Every 15 minutes</small></span>
-        <div class="watch__track" role="cell"><i class="band band--dense"></i></div>
-        <p class="watch__what" role="cell">Files new threads into lanes, pulls out asks and deadlines, drafts replies to urgent ones.</p>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>Deadline Sentinel</b><small>Hourly</small></span>
-        <div class="watch__track" role="cell"><i class="band band--hourly"></i></div>
-        <p class="watch__what" role="cell">Reminders at 72, 24, and 6 hours, and study blocks when work isn't on your calendar.</p>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>News Brief</b><small>Daily 6:15 am</small></span>
-        <div class="watch__track" role="cell"><i class="dot" style="left:26%"></i></div>
-        <p class="watch__what" role="cell">Neutral summaries of the top stories, with a reason only when one touches your world.</p>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>Career Scout</b><small>Mon and Thu 5 pm</small></span>
-        <div class="watch__track" role="cell"><i class="dot" style="left:70.8%"></i></div>
-        <p class="watch__what" role="cell">New postings that fit, tailored bullets, and follow-ups with contacts that are due.</p>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>Weekly Review</b><small>Sundays 7 pm</small></span>
-        <div class="watch__track" role="cell"><i class="dot" style="left:79.2%"></i></div>
-        <p class="watch__what" role="cell">Done versus planned, next week's crunch days, and three priorities you confirm.</p>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>Evening Shutdown</b><small>Daily 9:30 pm</small></span>
-        <div class="watch__track" role="cell"><i class="dot" style="left:89.6%"></i></div>
-        <p class="watch__what" role="cell">What got done, what slipped with a new slot, and tomorrow's first commitment.</p>
-      </div>
-      <div class="watch__row" role="row">
-        <span class="watch__name" role="rowheader"><b>Ask HELM</b><small>Whenever you ask</small></span>
-        <div class="watch__track" role="cell"><i class="band band--ondemand"></i></div>
-        <p class="watch__what" role="cell">Chat or voice on every page. Every answer cites its source; anything it offers to do becomes an approval.</p>
-      </div>
-      <div class="watch__now" id="watch-now" aria-hidden="true" hidden><span>Now</span></div>
-    </div>
-
-    <figure class="agents__shot">
-      <img src="assets/shots/approvals.webp" srcset="assets/shots/approvals-sm.webp 960w, assets/shots/approvals.webp 1920w" sizes="(max-width: 1180px) 100vw, 1180px" width="1920" height="1200" alt="HELM's Approvals page: two reply drafts and a study block, each showing the exact payload with Reject, Edit, and Approve buttons.">
-      <figcaption>Approvals: what each agent proposed, exactly as it would be sent.</figcaption>
-    </figure>
-  </div>
-</section>
-
 <section class="section" id="trust" aria-labelledby="trust-title">
-  <div class="wrap trust">
-    <div class="head">
-      <h2 id="trust-title">Rules HELM keeps, even when an agent asks nicely.</h2>
+  <div class="wrap">
+    <div class="intro">
+      <h2 class="section__title" id="trust-title">Rules HELM keeps</h2>
     </div>
     <dl class="rules">
-      <div><dt>Read-only by default</dt><dd>Every connection starts read-only. Sending, posting, booking, and changing records happen only through an approval you confirm.</dd></div>
-      <div><dt>Keys stay locked away</dt><dd>Sign-in tokens live in one gateway, encrypted at rest. Never in the browser, never in logs.</dd></div>
-      <div><dt>Official APIs only</dt><dd>No scraping, no borrowed browser sessions, no unofficial endpoints. If a service has no API, HELM uses its export.</dd></div>
-      <div><dt>Content is data</dt><dd>Text that arrives in email, chat, or a web page can't give an agent orders. A forward to an unknown address is blocked and flagged.</dd></div>
-      <div><dt>Passkeys, not passwords</dt><dd>Sign in with Face ID, Touch ID, Windows Hello, or your phone. A one-time recovery code is the only other way in.</dd></div>
-      <div><dt>No bank data, ever</dt><dd>HELM never connects bank, card, or brokerage accounts. Markets shows public data only.</dd></div>
+      <div><dt>Read-only by default</dt><dd>Every connection starts read-only. Sending, posting, and booking happen only through an approval you confirm.</dd></div>
+      <div><dt>Keys stay locked away</dt><dd>Sign-in tokens live in one place, encrypted. Never in the browser, never in logs.</dd></div>
+      <div><dt>Official APIs only</dt><dd>No scraping and no borrowed browser sessions. If a service has no API, HELM uses its export.</dd></div>
+      <div><dt>Content is data</dt><dd>Text in an email or a web page can't give an agent orders. A forward to an unknown address is blocked.</dd></div>
+      <div><dt>Passkeys, not passwords</dt><dd>Sign in with Face ID, Touch ID, Windows Hello, or your phone.</dd></div>
+      <div><dt>No bank data, ever</dt><dd>HELM never connects bank, card, or brokerage accounts.</dd></div>
     </dl>
   </div>
 </section>
 
-<section class="section section--alt" aria-labelledby="everywhere-title">
-  <div class="wrap everywhere">
-    <figure class="everywhere__shot">
-      <img src="assets/shots/inbox.webp" srcset="assets/shots/inbox-sm.webp 960w, assets/shots/inbox.webp 1920w" sizes="(max-width: 1000px) 100vw, 640px" width="1920" height="1200" alt="HELM's Inbox in glass mode: four lanes of mail with a client's message open.">
-    </figure>
-    <div class="everywhere__copy">
-      <h2 id="everywhere-title">On your laptop, your phone, and out loud.</h2>
-      <dl class="pairs">
-        <div><dt>Installs like an app</dt><dd>On any phone or computer, and keeps working offline with your last sync.</dd></div>
-        <div><dt>Answers by voice</dt><dd>Ask "What do I have due tomorrow?" and the answer starts speaking while the rest is still being written.</dd></div>
-        <div><dt>Lives in your menu bar</dt><dd>Press Ctrl+Space anywhere to talk to HELM, with native notifications.</dd></div>
-        <div><dt>Looks the way you like</dt><dd>Matte glass over a scene you choose, or plain light and dark themes.</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section class="section invite" id="invite" aria-labelledby="invite-title">
+<section class="section section--tint invite" id="invite" aria-labelledby="invite-title">
   <div class="wrap invite__in">
     <div class="invite__copy">
-      <h2 id="invite-title">Get your quiz link.</h2>
-      <p>HELM is opening to new people in waves. Leave your email and we'll send your personal quiz link when your spot opens. Five minutes later, your command center is running.</p>
+      <svg class="invite__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
+      <h2 class="section__title" id="invite-title">Get your quiz link</h2>
+      <p>HELM is opening to new people in waves. Leave your email and we'll send your personal quiz link when your spot opens.</p>
     </div>
     <form class="invite__form" id="invite-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="company">
       <input type="hidden" name="form-name" value="waitlist">
@@ -394,13 +338,13 @@
 
 <section class="section" id="faq" aria-labelledby="faq-title">
   <div class="wrap faq">
-    <h2 id="faq-title">Questions</h2>
+    <h2 class="section__title" id="faq-title">Questions</h2>
     <div class="faq__list">
-      <details><summary>Who is HELM for?</summary><p>Anyone whose week runs across too many apps: students, founders, people with a job and a side project, people in a job search. The quiz is what makes it fit one person instead of a persona.</p></details>
-      <details><summary>Will an agent ever send something on its own?</summary><p>No. Agents only have read access. Anything that would send, post, book, or change a record becomes an approval card with the exact payload, and nothing happens until you approve it.</p></details>
-      <details><summary>Can I change my answers later?</summary><p>Yes. Add or remove pages, hobbies, connections, and agents at any time, rearrange Today, and tune each agent's schedule and budget.</p></details>
-      <details><summary>What if an app I use isn't listed?</summary><p>HELM speaks the Model Context Protocol, so any service with a remote MCP server can be added by URL. Calendars connect through ICS links.</p></details>
-      <details><summary>Does HELM see my bank accounts?</summary><p>Never. HELM has no bank, card, or brokerage connections, and its Markets page shows public market data only.</p></details>
+      <details><summary>Who is HELM for?</summary><p>Anyone whose week runs across too many apps: students, founders, people with a job and a side project. The quiz is what makes it fit one person instead of a persona.</p></details>
+      <details><summary>Will an agent ever send something on its own?</summary><p>No. Agents only read. Anything that would send, post, or book becomes an approval with the exact message, and nothing happens until you approve it.</p></details>
+      <details><summary>Can I change my answers later?</summary><p>Yes. Add or remove pages, hobbies, connections, and agents at any time, and rearrange Today however you like.</p></details>
+      <details><summary>What if an app I use isn't listed?</summary><p>HELM speaks the Model Context Protocol, so any service with a remote MCP server can be added by its address. Calendars connect through ICS links.</p></details>
+      <details><summary>Does HELM see my bank accounts?</summary><p>Never. HELM has no bank, card, or brokerage connections.</p></details>
     </div>
   </div>
 </section>
@@ -413,12 +357,11 @@
       <svg class="brand__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
       <span>HELM</span>
     </a>
-    <p class="foot__fine">Screens show HELM with sample data for a fictional user. Glass-mode scene: "PRISMA Frankfurt – Atrium" by Lars Gruber, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener" target="_blank">CC BY-SA 4.0</a>. App icons from Simple Icons; names and marks belong to their owners.</p>
+    <p class="foot__fine">Videos show HELM with sample data.</p>
     <p class="foot__fine">© <span id="year">2026</span> HELM</p>
   </div>
 </footer>
 
-<script src="assets/vendor/three-r128.min.js" defer></script>
 <script src="assets/site.js" defer></script>
 </body>
 </html>

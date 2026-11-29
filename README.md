@@ -4,14 +4,11 @@ Marketing site for HELM, the personal command center. Static HTML/CSS/JS, no bui
 
 | Path | What |
 | --- | --- |
-| `index.html` | The page: hero, how it works, trial quiz, tour, agents, trust, waitlist, FAQ |
-| `assets/site.css` | Styles, built on HELM's dark design tokens |
-| `assets/site.js` | 3D hero (three.js), scroll and tilt motion, trial quiz, tour tabs, waitlist submit |
-| `assets/shots/` | Real HELM screenshots (glass mode, sample data for a fictional user) |
-| `assets/vendor/` | three.js r128 (MIT), self-hosted |
-| `assets/icons/` | App icons from Simple Icons (CC0) |
+| `index.html` | The page: the walkthrough, a day with HELM, outdoors, phone, trial quiz, trust, waitlist, FAQ |
+| `assets/site.css` | Styles: a white, airy theme on HELM's own typefaces |
+| `assets/site.js` | Clips that play on screen, the walkthrough player, the trial quiz, waitlist submit |
+| `assets/video/` | Clips cut from the HELM walkthrough videos, their posters, and the full walkthrough |
 | `assets/og.png` | Link preview image (1200×630) |
-| `design/night-watch.md` | The design philosophy behind the page and preview image |
 | `netlify.toml` | Publish settings and security headers |
 
 ## Preview locally
@@ -30,4 +27,3 @@ Then open http://localhost:8090.
 
 The trial quiz on the page is a demo only: nothing picked there is saved or sent.
 
-Glass-mode scene in the screenshots: "PRISMA Frankfurt – Atrium" by Lars Gruber, CC BY-SA 4.0.
