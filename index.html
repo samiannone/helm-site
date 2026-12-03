@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body>
 
@@ -45,8 +45,10 @@
 <main id="main">
 
 <section class="hero" id="top">
+  <div class="loop" data-loop aria-hidden="true">
+    <span class="liquid loop__glass" data-liquid="bead" data-size="360" data-interactive><svg class="liquid__fallback hero__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
+  </div>
   <div class="wrap hero__in">
-    <span class="liquid hero__glass" data-liquid="bead" data-size="200" data-interactive aria-hidden="true"><svg class="liquid__fallback hero__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
     <h1 class="hero__title">Everything you're steering, in one place.</h1>
     <p class="hero__lede">HELM is a personal command center for school, work, and life. Answer a few questions and it sets itself up around you.</p>
     <div class="hero__cta">
@@ -363,6 +365,8 @@
 </footer>
 
 <script src="assets/liquid.js" defer></script>
+<script src="assets/loop-tiles.js" defer></script>
+<script src="assets/loop.js" defer></script>
 <script src="assets/site.js" defer></script>
 </body>
 </html>

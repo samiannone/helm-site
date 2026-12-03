@@ -95,14 +95,21 @@ p { text-wrap: pretty; }
 .nav .btn { margin-left: auto; }
 @media (min-width: 920px) { .nav__links { display: flex; } .nav .btn { margin-left: 0; } }
 
-/* Hero: the videos' title card */
-.hero { padding-block: clamp(64px, 10vw, 120px) clamp(72px, 9vw, 120px); }
-.hero__in { display: grid; justify-items: center; text-align: center; gap: 22px; margin-bottom: clamp(48px, 7vw, 80px); }
+/* Hero: the glass, and everything HELM connects to coming out of it and going back in (assets/loop.js) */
+.hero { padding-block: 0 clamp(72px, 9vw, 120px); }
+.loop { position: relative; height: clamp(340px, 56vh, 680px); overflow: hidden; }
+.loop::after { content: ""; position: absolute; inset: auto 0 0; height: 18%; background: linear-gradient(transparent, var(--paper)); pointer-events: none; }
+.loop__field { position: absolute; top: 0; left: 0; height: 1080px; transform-origin: 0 0; }
+.loop__glow { position: absolute; top: 0; left: 0; width: 900px; height: 900px; border-radius: 50%; will-change: transform; }
+.loop__tile { position: absolute; top: 0; left: 0; width: 116px; height: 116px; display: grid; place-items: center; border-radius: 24%; opacity: 0; will-change: transform, opacity; box-shadow: 0 10px 15px -3px rgba(22, 22, 22, 0.12), 0 4px 6px -4px rgba(22, 22, 22, 0.1); }
+.loop__logo { width: 54%; height: 54%; fill: currentColor; }
+.loop__icon { width: 52%; height: 52%; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.hero__in { display: grid; justify-items: center; text-align: center; gap: 22px; margin-top: clamp(8px, 2vw, 24px); margin-bottom: clamp(48px, 7vw, 80px); }
 /* The living form: HELM's glass, drawn by assets/liquid.js; the flat mark until it is live. */
 .liquid { position: relative; display: inline-grid; place-items: center; flex: none; }
 .liquid canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .liquid.is-live .liquid__fallback { visibility: hidden; }
-.hero__glass { width: 200px; height: 200px; margin: -24px 0 -16px; }
+.loop__glass { position: absolute; top: 50%; left: 50%; height: 46%; aspect-ratio: 1; transform: translate(-50%, -50%); }
 .hero__mark { width: 40px; height: 46px; fill: var(--ink); }
 .hero__title { font: 400 var(--step-4)/1.04 var(--serif); letter-spacing: -0.02em; max-width: 14ch; }
 .hero__lede { max-width: 44ch; color: var(--ink-2); font-size: var(--step-1); line-height: 1.55; }
@@ -111,7 +118,6 @@ p { text-wrap: pretty; }
   .js .hero__in > * { animation: rise 900ms var(--ease) both; }
   .js .hero__in > :nth-child(2) { animation-delay: 80ms; }
   .js .hero__in > :nth-child(3) { animation-delay: 160ms; }
-  .js .hero__in > :nth-child(4) { animation-delay: 240ms; }
   .js .film { animation: rise 1100ms 320ms var(--ease) both; }
 }
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
