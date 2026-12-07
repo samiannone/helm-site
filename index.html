@@ -10,17 +10,17 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://helmit.ai/">
 <meta property="og:title" content="HELM">
-<meta property="og:description" content="Everything you're steering, in one place.">
+<meta property="og:description" content="HELM is a personal command center for school, work, and life. Answer a few questions and it sets itself up around you, with agents that never act without your yes.">
 <meta property="og:image" content="https://helmit.ai/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://helmit.ai/">
-<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="/assets/site.css?v=3">
 </head>
 <body>
 
@@ -28,18 +28,30 @@
 
 <header class="nav">
   <div class="wrap nav__in">
-    <a class="brand" href="#top" aria-label="HELM home">
+    <a class="brand" href="/" aria-label="HELM home">
       <svg class="brand__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
       <span>HELM</span>
     </a>
-    <nav class="nav__links" aria-label="Sections">
-      <a href="#day">A day with HELM</a>
-      <a href="#phone">On your phone</a>
-      <a href="#quiz">Try the quiz</a>
-      <a href="#trust">Trust</a>
+    <nav class="nav__links" aria-label="Pages">
+      <a href="/how-it-works/">How it works</a>
+      <a href="/apps/">Apps</a>
+      <a href="/outdoors/">Outdoors</a>
+      <a href="/phone/">Phone</a>
+      <a href="/trust/">Trust</a>
+      <a href="/quiz/">Try the quiz</a>
     </nav>
-    <a class="btn btn--small" href="#invite">Get early access</a>
+    <a class="btn btn--small" href="/join/">Get early access</a>
   </div>
+  <nav class="subnav" aria-label="Pages">
+    <div class="subnav__in">
+      <a href="/how-it-works/">How it works</a>
+      <a href="/apps/">Apps</a>
+      <a href="/outdoors/">Outdoors</a>
+      <a href="/phone/">Phone</a>
+      <a href="/trust/">Trust</a>
+      <a href="/quiz/">Try the quiz</a>
+    </div>
+  </nav>
 </header>
 
 <main id="main">
@@ -48,305 +60,84 @@
   <div class="loop" data-loop aria-hidden="true">
     <span class="liquid loop__glass" data-liquid="bead" data-size="360" data-interactive><svg class="liquid__fallback hero__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
   </div>
-  <div class="wrap hero__in">
-    <h1 class="hero__title">Everything you're steering, in one place.</h1>
-    <p class="hero__lede">HELM is a personal command center for school, work, and life. Answer a few questions and it sets itself up around you.</p>
-    <div class="hero__cta">
-      <a class="btn" href="#invite">Get early access</a>
-      <a class="btn btn--ghost" href="#film-wrap">Watch the walkthrough</a>
+  <div class="wrap pagehead">
+    <h1 class="pagehead__title">Everything you're steering, in one place.</h1>
+    <p class="pagehead__lede">HELM is a personal command center for school, work, and life. Answer a few questions and it sets itself up around you: your dashboard, your apps, and agents that never act without your yes.</p>
+    <div class="pagehead__cta">
+      <a class="btn" href="/join/">Get early access</a>
+      <a class="btn btn--ghost" href="/quiz/">Try the quiz</a>
     </div>
   </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="tour-title">
   <div class="wrap">
-    <figure class="film" id="film-wrap">
-      <video id="film" data-clip src="assets/video/today.mp4" data-full="assets/video/walkthrough.mp4" data-poster="assets/video/walkthrough.jpg" poster="assets/video/today.jpg" muted loop playsinline autoplay preload="auto" width="1280" height="694" aria-label="HELM's Today page: a greeting, the weather, next class, workload, and the morning's news."></video>
-      <button class="film__play" id="film-play" type="button">
-        <span class="film__icon" aria-hidden="true"></span>
-        <span>Play the walkthrough</span>
-        <span class="film__len">2:16</span>
-      </button>
+    <h2 class="section__title" id="tour-title">A minute with HELM</h2>
+    <figure class="screen screen--hero"><video data-clip src="/assets/video/tour.mp4" poster="/assets/video/tour.jpg" muted loop playsinline preload="none" width="1280" height="800" aria-label="A tour of HELM: Today, the morning brief, the plan, the inbox, approvals, and the 3D outdoor maps."></video></figure>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="explore-title">
+  <div class="wrap">
+    <h2 class="section__title" id="explore-title">Explore HELM</h2>
+    <div class="cards">
+      <a class="card" href="/how-it-works/">
+        <div class="card__media"><video data-clip src="/assets/motion/wide/arc.mp4" poster="/assets/motion/wide/arc.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>How it works</h3>
+        <p>A day with HELM, from the morning brief to the last reply.</p>
+      </a>
+      <a class="card" href="/apps/">
+        <div class="card__media"><video data-clip src="/assets/motion/wide/wall.mp4" poster="/assets/motion/wide/wall.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>Apps</h3>
+        <p>Mail, calendars, classes, and more, read in one place.</p>
+      </a>
+      <a class="card" href="/outdoors/">
+        <div class="card__media"><video data-clip src="/assets/video/outdoors.mp4" poster="/assets/video/outdoors.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>Outdoors</h3>
+        <p>The mountains in 3D, with live conditions.</p>
+      </a>
+      <a class="card" href="/phone/">
+        <div class="card__media"><video data-clip src="/assets/motion/wide/float.mp4" poster="/assets/motion/wide/float.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>On your phone</h3>
+        <p>The same command center, sized for one hand.</p>
+      </a>
+      <a class="card" href="/trust/">
+        <div class="card__media"><video data-clip src="/assets/motion/wide/yes.mp4" poster="/assets/motion/wide/yes.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>Trust</h3>
+        <p>Rules HELM keeps, even when an agent asks nicely.</p>
+      </a>
+      <a class="card" href="/quiz/">
+        <div class="card__media"><video data-clip src="/assets/motion/wide/clusters.mp4" poster="/assets/motion/wide/clusters.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+        <h3>Try the quiz</h3>
+        <p>Five questions, and watch your HELM take shape.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Everything you're steering">
+  <div class="wrap gallery">
+    <figure class="band">
+      <video data-clip muted loop playsinline preload="none" poster="/assets/motion/wide/ring.jpg" aria-label="Everything you're steering, in one place.">
+      <source src="/assets/motion/wide/ring.mp4"></video>
+    </figure>
+    <figure class="band">
+      <video data-clip muted loop playsinline preload="none" poster="/assets/motion/wide/stream.jpg" aria-label="A dozen apps in. One clear day out.">
+      <source src="/assets/motion/wide/stream.mp4"></video>
     </figure>
   </div>
 </section>
 
-<section class="section" id="day" aria-labelledby="day-title">
+<section class="section section--tint closing" aria-labelledby="closing-title">
   <div class="wrap">
-    <h2 class="section__title" id="day-title">A day with HELM</h2>
-
-    <article class="chapter">
-      <div class="chapter__clip">
-        <video data-clip src="assets/video/day.mp4" poster="assets/video/day.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="The Morning Brief and the day's timeline on HELM's Today page."></video>
-      </div>
-      <div class="chapter__text">
-        <h3>Your morning, written for you</h3>
-        <p>Every morning HELM writes a brief: the three things that matter most, where to be, and what's due. Classes, calendars, and assignments come together, so the whole day is clear at a glance.</p>
-      </div>
-    </article>
-
-    <article class="chapter chapter--flip">
-      <div class="chapter__clip">
-        <video data-clip src="assets/video/voice.mp4" poster="assets/video/voice.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="Asking HELM out loud what is due tomorrow, and its spoken answer."></video>
-      </div>
-      <div class="chapter__text">
-        <h3>Ask it out loud</h3>
-        <p>"What do I have due tomorrow?" Two things: Problem Set 7 and the market analysis memo. Hold the globe, or press Ctrl+Space, and just ask.</p>
-      </div>
-    </article>
-
-    <article class="chapter">
-      <div class="chapter__clip">
-        <video data-clip src="assets/video/plan.mp4" poster="assets/video/plan.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="Typing a task with the word tomorrow, and HELM filing it on tomorrow in the Plan."></video>
-      </div>
-      <div class="chapter__text">
-        <h3>Write it down once</h3>
-        <p>Type a task the way you'd say it. HELM reads "tomorrow" and files it on the right day, right next to the coursework.</p>
-      </div>
-    </article>
-
-    <article class="chapter chapter--flip">
-      <div class="chapter__clip">
-        <video data-clip src="assets/video/inbox.mp4" poster="assets/video/inbox.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="HELM's Inbox, with threads sorted into lanes and one message open."></video>
-      </div>
-      <div class="chapter__text">
-        <h3>Every inbox, in four lanes</h3>
-        <p>Every inbox lands in one place, sorted into Needs reply, Waiting, FYI, and Newsletters. Answer what needs a reply and skip the rest.</p>
-      </div>
-    </article>
-
-    <article class="chapter">
-      <div class="chapter__clip">
-        <video data-clip src="assets/video/approvals.mp4" poster="assets/video/approvals.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="An agent's draft reply waiting in Approvals, approved with one tap."></video>
-      </div>
-      <div class="chapter__text">
-        <h3>Nothing leaves without your yes</h3>
-        <p>Agents draft the replies. You see exactly what would be sent, and one tap sends it. Nothing goes out without your approval.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section class="section section--tint" id="outdoors" aria-labelledby="outdoors-title">
-  <div class="wrap">
-    <div class="intro">
-      <h2 class="section__title" id="outdoors-title">And for days outside</h2>
-      <p>HELM maps the mountains in 3D, with live conditions: snow, wind, temperature, and avalanche danger.</p>
-    </div>
-    <div class="outdoors__lead">
-      <video data-clip src="assets/video/outdoors.mp4" poster="assets/video/outdoors.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="A 3D map of the Colorado mountains with temperatures and scores for nearby hikes."></video>
-    </div>
-    <div class="outdoors__pair">
-      <figure>
-        <video data-clip src="assets/video/ski.mp4" poster="assets/video/ski.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="Arapahoe Basin as a 3D map with its runs and lifts."></video>
-        <figcaption><b>Every ski area in 3D.</b> Turn the mountain and see its runs and lifts on real terrain.</figcaption>
-      </figure>
-      <figure>
-        <video data-clip src="assets/video/hike.mp4" poster="assets/video/hike.jpg" muted loop playsinline preload="none" width="1280" height="694" aria-label="The Emerald Lake trail drawn on 3D terrain."></video>
-        <figcaption><b>Every hike, scored.</b> The route, the climb, and whether today is a good day to go.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="phone" aria-labelledby="phone-title">
-  <div class="wrap">
-    <div class="intro">
-      <h2 class="section__title" id="phone-title">HELM, in your pocket</h2>
-      <p>The same command center on your phone, sized for one hand.</p>
-    </div>
-    <div class="phones" id="phones">
-      <figure>
-        <video data-clip src="assets/video/p-folded.mp4" poster="assets/video/p-folded.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Today on a phone, folded into tiles."></video>
-        <figcaption><b>The day, folded</b> Today fits on one screen. Tap a tile to open it.</figcaption>
-      </figure>
-      <figure>
-        <video data-clip src="assets/video/p-capture.mp4" poster="assets/video/p-capture.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Adding a task from the phone's capture button."></video>
-        <figcaption><b>Capture in a second</b> A thought or a task, saved before it gets away.</figcaption>
-      </figure>
-      <figure>
-        <video data-clip src="assets/video/p-approve.mp4" poster="assets/video/p-approve.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Approving a drafted reply on a phone."></video>
-        <figcaption><b>Approve from anywhere</b> A draft is waiting? Say yes from wherever you are.</figcaption>
-      </figure>
-      <figure>
-        <video data-clip src="assets/video/p-3d.mp4" poster="assets/video/p-3d.jpg" muted loop playsinline preload="none" width="400" height="840" aria-label="Turning a 3D ski map with a finger on a phone."></video>
-        <figcaption><b>3D, by touch</b> Every ski area and trail is a map you turn with a finger.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="section section--tint" id="quiz" aria-labelledby="quiz-title">
-  <div class="wrap">
-    <div class="intro">
-      <h2 class="section__title" id="quiz-title">Built around you, in five minutes</h2>
-      <p>HELM starts with a short quiz about the person using it, then sets up the pages, apps, and agents that person needs. Try a preview below. Nothing you pick here is saved or sent.</p>
-    </div>
-
-    <div class="quiz">
-      <form class="quiz__form" id="quiz-form" aria-label="Trial quiz">
-        <div class="trial">
-          <span class="trial__step" id="trial-step">Step 1 of 5</span>
-          <div class="trial__bar" aria-hidden="true"><i id="trial-fill"></i></div>
-        </div>
-
-        <fieldset class="q">
-          <legend>Who is this HELM for?</legend>
-          <div class="field field--q">
-            <label for="q0-name">First name</label>
-            <input id="q0-name" name="who" type="text" autocomplete="off" maxlength="24" value="Alex" placeholder="Alex">
-          </div>
-          <p class="q__hint">Every HELM is built for one person. The full quiz also asks about your school or work, your time zone, and when your day starts.</p>
-        </fieldset>
-
-        <fieldset class="q">
-          <legend>What fills your week?</legend>
-          <div class="chips">
-            <label class="chip"><input type="checkbox" name="life" value="school" id="q1-school" checked><span>Classes</span></label>
-            <label class="chip"><input type="checkbox" name="life" value="work" id="q1-work"><span>A job</span></label>
-            <label class="chip"><input type="checkbox" name="life" value="business" id="q1-business" checked><span>Running a business</span></label>
-            <label class="chip"><input type="checkbox" name="life" value="jobsearch" id="q1-jobsearch"><span>Job search</span></label>
-            <label class="chip"><input type="checkbox" name="life" value="training" id="q1-training" checked><span>Training</span></label>
-            <label class="chip"><input type="checkbox" name="life" value="markets" id="q1-markets"><span>Following markets</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="q">
-          <legend>Where does your stuff live?</legend>
-          <div class="chips">
-            <label class="chip"><input type="checkbox" name="apps" value="Gmail" id="q2-gmail" checked><span>Gmail</span></label>
-            <label class="chip"><input type="checkbox" name="apps" value="Outlook" id="q2-outlook"><span>Outlook</span></label>
-            <label class="chip"><input type="checkbox" name="apps" value="Slack" id="q2-slack"><span>Slack</span></label>
-            <label class="chip"><input type="checkbox" name="apps" value="Google Calendar" id="q2-gcal" checked><span>Google Calendar</span></label>
-            <label class="chip"><input type="checkbox" name="apps" value="Canvas" id="q2-canvas" checked><span>Canvas</span></label>
-            <label class="chip"><input type="checkbox" name="apps" value="Apple Health" id="q2-health" checked><span>Apple Health</span></label>
-            <label class="chip"><input type="checkbox" name="apps" value="Strava" id="q2-strava"><span>Strava</span></label>
-            <label class="chip"><input type="checkbox" name="apps" value="GitHub" id="q2-github"><span>GitHub</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="q">
-          <legend>What do you want off your plate first?</legend>
-          <div class="chips">
-            <label class="chip"><input type="checkbox" name="hand" value="inbox" id="q3-inbox" checked><span>Inbox triage</span></label>
-            <label class="chip"><input type="checkbox" name="hand" value="brief" id="q3-brief" checked><span>A plan for each morning</span></label>
-            <label class="chip"><input type="checkbox" name="hand" value="deadlines" id="q3-deadlines"><span>Never missing a deadline</span></label>
-            <label class="chip"><input type="checkbox" name="hand" value="review" id="q3-review"><span>A weekly review</span></label>
-            <label class="chip"><input type="checkbox" name="hand" value="news" id="q3-news"><span>News that matters to me</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="q">
-          <legend>What's yours, outside of work?</legend>
-          <div class="chips">
-            <label class="chip"><input type="checkbox" name="hobby" value="Guitar" id="q4-guitar" checked><span>Guitar</span></label>
-            <label class="chip"><input type="checkbox" name="hobby" value="Outdoors" id="q4-outdoors" checked><span>Outdoors</span></label>
-            <label class="chip"><input type="checkbox" name="hobby" value="Ski" id="q4-ski"><span>Skiing</span></label>
-            <label class="chip"><input type="checkbox" name="hobby" value="Language" id="q4-language"><span>A language</span></label>
-            <label class="chip"><input type="checkbox" name="hobby" value="Reading" id="q4-reading"><span>Reading</span></label>
-            <label class="chip"><input type="checkbox" name="hobby" value="Making" id="q4-making"><span>Making things</span></label>
-          </div>
-        </fieldset>
-
-        <div class="trial__nav">
-          <button type="button" class="btn btn--ghost" id="trial-back">Back</button>
-          <button type="button" class="btn" id="trial-next">Next</button>
-        </div>
-      </form>
-
-      <aside class="plan" aria-live="polite" aria-label="The HELM these answers would build">
-        <div class="plan__head">
-          <span class="liquid plan__glass" id="plan-glass" data-liquid="bead" data-size="64" data-shadow="off" aria-hidden="true"><svg class="liquid__fallback plan__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
-          <div class="plan__who">
-            <p class="plan__label" id="plan-label">Alex's HELM</p>
-            <p class="plan__sum" id="plan-sum"></p>
-          </div>
-          <span class="plan__state" id="plan-state">Draft</span>
-        </div>
-        <div class="plan__build" id="plan-build" hidden>
-          <ol class="buildlog" id="build-log"></ol>
-          <p class="plan__hello" id="plan-hello"></p>
-        </div>
-        <div class="plan__block">
-          <h3>Pages</h3>
-          <ul class="tags" id="plan-pages"></ul>
-        </div>
-        <div class="plan__block">
-          <h3>Agents on duty</h3>
-          <ul class="agentlist" id="plan-agents"></ul>
-        </div>
-        <div class="plan__block">
-          <h3>Apps it asks to read, read-only</h3>
-          <ul class="tags" id="plan-apps"></ul>
-        </div>
-        <div class="plan__actions">
-          <a class="btn btn--block" href="#invite">Save my spot</a>
-          <button type="button" class="plan__restart" id="trial-restart" hidden>Start the trial over</button>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="trust" aria-labelledby="trust-title">
-  <div class="wrap">
-    <div class="intro">
-      <h2 class="section__title" id="trust-title">Rules HELM keeps</h2>
-    </div>
-    <dl class="rules">
-      <div><dt>Read-only by default</dt><dd>Every connection starts read-only. Sending, posting, and booking happen only through an approval you confirm.</dd></div>
-      <div><dt>Keys stay locked away</dt><dd>Sign-in tokens live in one place, encrypted. Never in the browser, never in logs.</dd></div>
-      <div><dt>Official APIs only</dt><dd>No scraping and no borrowed browser sessions. If a service has no API, HELM uses its export.</dd></div>
-      <div><dt>Content is data</dt><dd>Text in an email or a web page can't give an agent orders. A forward to an unknown address is blocked.</dd></div>
-      <div><dt>Passkeys, not passwords</dt><dd>Sign in with Face ID, Touch ID, Windows Hello, or your phone.</dd></div>
-      <div><dt>No bank data, ever</dt><dd>HELM never connects bank, card, or brokerage accounts.</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="section section--tint invite" id="invite" aria-labelledby="invite-title">
-  <div class="wrap invite__in">
-    <div class="invite__copy">
-      <span class="liquid invite__glass" data-liquid="gem" data-size="150" data-interactive aria-hidden="true"><svg class="liquid__fallback invite__mark" viewBox="0 0 348 404"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg></span>
-      <h2 class="section__title" id="invite-title">Get your quiz link</h2>
-      <p>HELM is opening to new people in waves. Leave your email and we'll send your personal quiz link when your spot opens.</p>
-    </div>
-    <form class="invite__form" id="invite-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="company">
-      <input type="hidden" name="form-name" value="waitlist">
-      <p class="hp"><label for="company">Leave this empty</label><input id="company" name="company" tabindex="-1" autocomplete="off"></p>
-      <div class="field">
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
-      </div>
-      <div class="field">
-        <label for="name">First name <span class="opt">(optional)</span></label>
-        <input id="name" name="name" type="text" autocomplete="given-name">
-      </div>
-      <div class="field">
-        <label for="first">What would you hand to HELM first?</label>
-        <select id="first" name="first">
-          <option>My inbox</option>
-          <option>My deadlines</option>
-          <option>Planning my day</option>
-          <option>A business I run</option>
-          <option>My job search</option>
-          <option>Health and training</option>
-        </select>
-      </div>
-      <input type="hidden" name="quiz" id="quiz-answers" value="">
-      <button class="btn btn--block" type="submit" id="invite-btn">Join the waitlist</button>
-      <p class="invite__status" id="invite-status" role="status"></p>
-      <p class="invite__fine">One email when your spot opens. No newsletter.</p>
-    </form>
-  </div>
-</section>
-
-<section class="section" id="faq" aria-labelledby="faq-title">
-  <div class="wrap faq">
-    <h2 class="section__title" id="faq-title">Questions</h2>
-    <div class="faq__list">
-      <details><summary>Who is HELM for?</summary><p>Anyone whose week runs across too many apps: students, founders, people with a job and a side project. The quiz is what makes it fit one person instead of a persona.</p></details>
-      <details><summary>Will an agent ever send something on its own?</summary><p>No. Agents only read. Anything that would send, post, or book becomes an approval with the exact message, and nothing happens until you approve it.</p></details>
-      <details><summary>Can I change my answers later?</summary><p>Yes. Add or remove pages, hobbies, connections, and agents at any time, and rearrange Today however you like.</p></details>
-      <details><summary>What if an app I use isn't listed?</summary><p>HELM speaks the Model Context Protocol, so any service with a remote MCP server can be added by its address. Calendars connect through ICS links.</p></details>
-      <details><summary>Does HELM see my bank accounts?</summary><p>Never. HELM has no bank, card, or brokerage connections.</p></details>
+    <figure class="band">
+      <video data-clip muted loop playsinline preload="none" poster="/assets/motion/wide/burst.jpg" aria-label="The center for everything.">
+      <source src="/assets/motion/wide/burst.mp4"></video>
+    </figure>
+    <div class="closing__text">
+      <h2 class="section__title" id="closing-title">Get your quiz link</h2>
+      <p>HELM is opening to new people in waves. Save your spot and we'll send your link when it opens.</p>
+      <a class="btn" href="/join/">Get early access</a>
     </div>
   </div>
 </section>
@@ -355,18 +146,18 @@
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <a class="brand" href="#top" aria-label="Back to top">
+    <a class="brand" href="/" aria-label="HELM home">
       <svg class="brand__mark" viewBox="0 0 348 404" aria-hidden="true"><rect width="88" height="404"/><rect x="130" y="111" width="88" height="182"/><rect x="260" width="88" height="404"/></svg>
       <span>HELM</span>
     </a>
-    <p class="foot__fine">Videos show HELM with sample data.</p>
-    <p class="foot__fine">© <span id="year">2026</span> HELM</p>
+    <ul class="foot__links"><li><a href="/how-it-works/">How it works</a></li><li><a href="/apps/">Apps</a></li><li><a href="/outdoors/">Outdoors</a></li><li><a href="/phone/">Phone</a></li><li><a href="/trust/">Trust</a></li><li><a href="/quiz/">Try the quiz</a></li><li><a href="/join/">Get early access</a></li></ul>
+    <p class="foot__fine">Screens show HELM with sample data. © <span id="year">2026</span> HELM</p>
   </div>
 </footer>
 
-<script src="assets/liquid.js" defer></script>
-<script src="assets/loop-tiles.js" defer></script>
-<script src="assets/loop.js" defer></script>
-<script src="assets/site.js" defer></script>
+<script src="/assets/liquid.js" defer></script>
+<script src="/assets/loop-tiles.js" defer></script>
+<script src="/assets/loop.js" defer></script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
